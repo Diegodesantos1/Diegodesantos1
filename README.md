@@ -1,5 +1,5 @@
 <h1 align="center">Diego de Santos</h1>
-<h3 align="center">Estudiando Ingeniería Matemática e Ingeniería Informática en España.</h3>
+<h3 align="center">Ingeniero Matemático e Ingeniero Informático.</h3>
 
 
 
